@@ -141,8 +141,9 @@
       <br />
       <sub>
         <a href="https://github.com/Sahil-Psyche/Morrow-Releases/releases/tag/v0.2.0">Download v0.2.0 →</a>
-        · <em>app source is maintained privately</em>
       </sub>
+      <br />
+      <sub><em>Application source is maintained privately.</em></sub>
     </td>
     <td width="50%" valign="top">
       <h3>◈ <a href="https://github.com/Sahil-Psyche/LEAKEPEDIA">LEAKEPEDIA</a></h3>
