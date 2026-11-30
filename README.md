@@ -20,11 +20,11 @@
 </p>
 
 <p align="center">
-  <a href="#about-me">About</a> &nbsp;·&nbsp;
-  <a href="#technology--tools">Stack</a> &nbsp;·&nbsp;
-  <a href="#how-i-build">Principles</a> &nbsp;·&nbsp;
-  <a href="#selected-projects--repositories">Projects</a> &nbsp;·&nbsp;
-  <a href="#find-me-elsewhere">Contact</a>
+  <a href="#user-content-about-me">About</a> &nbsp;·&nbsp;
+  <a href="#user-content-technology--tools">Stack</a> &nbsp;·&nbsp;
+  <a href="#user-content-how-i-build">Principles</a> &nbsp;·&nbsp;
+  <a href="#user-content-selected-projects--repositories">Projects</a> &nbsp;·&nbsp;
+  <a href="#user-content-find-me-elsewhere">Contact</a>
 </p>
 
 ---
